@@ -1,0 +1,2417 @@
+{
+  "schema_version": "0.1.0",
+  "fields": [
+    {
+      "code": "AI",
+      "name": "Artificial Intelligence",
+      "problems": [
+        {
+          "id": "AI-01",
+          "title": "Artificial general intelligence",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-02",
+          "title": "Continual learning without catastrophic forgetting",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-03",
+          "title": "Long-term artificial memory",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-04",
+          "title": "AI hallucinations",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-05",
+          "title": "Reliable autonomous AI agents",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-06",
+          "title": "Multi-agent collaboration",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-07",
+          "title": "Automated scientific discovery",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-08",
+          "title": "Causal reasoning",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-09",
+          "title": "Abstract reasoning and generalization",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-10",
+          "title": "Self-improving AI with safety controls",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-11",
+          "title": "Energy-efficient AI architectures",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-12",
+          "title": "Learning from limited data",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-13",
+          "title": "Multimodal intelligence",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-14",
+          "title": "Artificial world models",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-15",
+          "title": "AI interpretability",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-16",
+          "title": "AI alignment and safety",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-17",
+          "title": "Knowledge transfer between models",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-18",
+          "title": "Automated mathematical reasoning",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-19",
+          "title": "Reliable AI evaluation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AI-20",
+          "title": "Human-AI collaboration",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "SCI",
+      "name": "Knowledge and Scientific Research",
+      "problems": [
+        {
+          "id": "SCI-01",
+          "title": "Fragmented human knowledge",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-02",
+          "title": "Contradictory scientific findings",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-03",
+          "title": "Scientific reproducibility",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-04",
+          "title": "Research duplication",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-05",
+          "title": "Identifying unexplored research problems",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-06",
+          "title": "Automated literature reviews",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-07",
+          "title": "Cross-disciplinary knowledge discovery",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-08",
+          "title": "Automated hypothesis generation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-09",
+          "title": "Experiment design optimization",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-10",
+          "title": "Scientific misinformation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-11",
+          "title": "Research dependency mapping",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-12",
+          "title": "Scientific evidence verification",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-13",
+          "title": "Knowledge preservation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-14",
+          "title": "Automated research replication",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SCI-15",
+          "title": "Autonomous research laboratories",
+          "priority": "P2",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "ENG",
+      "name": "Energy",
+      "problems": [
+        {
+          "id": "ENG-01",
+          "title": "Commercially viable nuclear fusion",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-02",
+          "title": "Safer and cheaper nuclear fission",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-03",
+          "title": "Solar energy conversion efficiency",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-04",
+          "title": "Long-duration energy storage",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-05",
+          "title": "Higher battery energy density",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-06",
+          "title": "Battery degradation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-07",
+          "title": "Electricity transmission losses",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-08",
+          "title": "Intelligent electricity grids",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-09",
+          "title": "Renewable energy forecasting",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-10",
+          "title": "Global energy accessibility",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-11",
+          "title": "Industrial waste heat recovery",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-12",
+          "title": "Affordable hydrogen production",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-13",
+          "title": "Room-temperature ambient-pressure superconductivity",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-14",
+          "title": "Space-based solar energy",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-15",
+          "title": "Planetary-scale energy management",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-16",
+          "title": "Dyson swarm feasibility",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-17",
+          "title": "Energy consumption optimization",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENG-18",
+          "title": "Geothermal energy accessibility",
+          "priority": "P1",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "MED",
+      "name": "Medicine and Human Longevity",
+      "problems": [
+        {
+          "id": "MED-01",
+          "title": "Biological aging",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-02",
+          "title": "Cellular senescence",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-03",
+          "title": "DNA damage accumulation",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-04",
+          "title": "Cancer prevention and treatment",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-05",
+          "title": "Alzheimer's disease",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-06",
+          "title": "Parkinson's disease",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-07",
+          "title": "Cardiovascular diseases",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-08",
+          "title": "Diabetes",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-09",
+          "title": "Autoimmune diseases",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-10",
+          "title": "Antimicrobial resistance",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-11",
+          "title": "Organ regeneration",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-12",
+          "title": "Artificial biological organs",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-13",
+          "title": "Gene therapy safety and effectiveness",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-14",
+          "title": "Personalized medicine",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-15",
+          "title": "Affordable drug discovery",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-16",
+          "title": "Early disease detection",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-17",
+          "title": "Medical diagnostic errors",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-18",
+          "title": "Rare disease treatment",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-19",
+          "title": "Immune system rejuvenation",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-20",
+          "title": "Mitochondrial dysfunction",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-21",
+          "title": "Spinal cord regeneration",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-22",
+          "title": "Pandemic preparedness",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-23",
+          "title": "Global healthcare accessibility",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-24",
+          "title": "Medical AI reliability",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MED-25",
+          "title": "Biological lifespan extension",
+          "priority": "P2",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "BIO",
+      "name": "Biology and Biotechnology",
+      "problems": [
+        {
+          "id": "BIO-01",
+          "title": "Understanding cellular behavior",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-02",
+          "title": "Accurate whole-cell simulations",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-03",
+          "title": "Protein structure and function prediction",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-04",
+          "title": "Protein interaction prediction",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-05",
+          "title": "Understanding gene regulatory networks",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-06",
+          "title": "Genome interpretation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-07",
+          "title": "Understanding epigenetic regulation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-08",
+          "title": "Predicting biological evolution",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-09",
+          "title": "Tissue regeneration",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-10",
+          "title": "Safe synthetic biology",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-11",
+          "title": "Affordable biomanufacturing",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-12",
+          "title": "Microbiome modeling",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-13",
+          "title": "Biological data standardization",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-14",
+          "title": "Biological simulation validation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "BIO-15",
+          "title": "Ecosystem-level biological modeling",
+          "priority": "P1",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "NEU",
+      "name": "Neuroscience",
+      "problems": [
+        {
+          "id": "NEU-01",
+          "title": "Mapping human brain connectivity",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-02",
+          "title": "Understanding consciousness",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-03",
+          "title": "Understanding biological learning",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-04",
+          "title": "Understanding memory formation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-05",
+          "title": "Understanding human reasoning",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-06",
+          "title": "Brain simulation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-07",
+          "title": "Neural plasticity modeling",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-08",
+          "title": "Brain energy efficiency",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-09",
+          "title": "Brain-computer interfaces",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-10",
+          "title": "Neural tissue repair",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-11",
+          "title": "Understanding cognitive disorders",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-12",
+          "title": "Understanding sleep and cognition",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-13",
+          "title": "Computational neuron models",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-14",
+          "title": "Sparse neural connectivity",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "NEU-15",
+          "title": "Multisensory information integration",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "MAT",
+      "name": "Mathematics",
+      "problems": [
+        {
+          "id": "MAT-01",
+          "title": "P versus NP",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-02",
+          "title": "Riemann hypothesis",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-03",
+          "title": "Navier–Stokes existence and smoothness",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-04",
+          "title": "Yang–Mills existence and mass gap",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-05",
+          "title": "Birch and Swinnerton-Dyer conjecture",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-06",
+          "title": "Hodge conjecture",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-07",
+          "title": "Automated theorem proving",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-08",
+          "title": "Formal mathematical verification",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-09",
+          "title": "Efficient optimization algorithms",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-10",
+          "title": "Numerical simulation accuracy",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-11",
+          "title": "High-dimensional optimization",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-12",
+          "title": "Probabilistic reasoning",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-13",
+          "title": "Complex systems mathematics",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-14",
+          "title": "Automated mathematical discovery",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MAT-15",
+          "title": "Uncertainty quantification",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "PHY",
+      "name": "Fundamental Physics",
+      "problems": [
+        {
+          "id": "PHY-01",
+          "title": "Quantum gravity",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-02",
+          "title": "Nature of dark matter",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-03",
+          "title": "Nature of dark energy",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-04",
+          "title": "Matter-antimatter asymmetry",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-05",
+          "title": "Unification of fundamental interactions",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-06",
+          "title": "Black hole information paradox",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-07",
+          "title": "Origin of the universe",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-08",
+          "title": "Nature of spacetime",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-09",
+          "title": "Quantum measurement problem",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-10",
+          "title": "Neutrino properties",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-11",
+          "title": "Quantum many-body simulation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-12",
+          "title": "Turbulence modeling",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-13",
+          "title": "Plasma behavior prediction",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-14",
+          "title": "Computational particle physics",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "PHY-15",
+          "title": "Physics-informed machine learning",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "CHE",
+      "name": "Chemistry",
+      "problems": [
+        {
+          "id": "CHE-01",
+          "title": "Predicting chemical reactions",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CHE-02",
+          "title": "Discovery of efficient catalysts",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CHE-03",
+          "title": "Molecular property prediction",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CHE-04",
+          "title": "Sustainable chemical manufacturing",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CHE-05",
+          "title": "Efficient carbon capture chemistry",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CHE-06",
+          "title": "Affordable hydrogen production chemistry",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CHE-07",
+          "title": "Chemical waste reduction",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CHE-08",
+          "title": "Automated molecular discovery",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CHE-09",
+          "title": "Toxicity prediction",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CHE-10",
+          "title": "Accurate molecular simulations",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CHE-11",
+          "title": "Chemical reaction database quality",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CHE-12",
+          "title": "Sustainable alternatives to hazardous chemicals",
+          "priority": "P1",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "MTL",
+      "name": "Materials Science",
+      "problems": [
+        {
+          "id": "MTL-01",
+          "title": "Stronger lightweight materials",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-02",
+          "title": "Self-healing materials",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-03",
+          "title": "High-temperature-resistant materials",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-04",
+          "title": "Radiation-resistant materials",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-05",
+          "title": "Affordable nanomaterials",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-06",
+          "title": "Advanced semiconductor materials",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-07",
+          "title": "Superconducting materials",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-08",
+          "title": "Sustainable construction materials",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-09",
+          "title": "Recyclable composite materials",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-10",
+          "title": "Programmable materials",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-11",
+          "title": "Material degradation prediction",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-12",
+          "title": "Automated materials discovery",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-13",
+          "title": "Extreme-pressure materials",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-14",
+          "title": "Efficient thermal insulation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "MTL-15",
+          "title": "Material property simulation",
+          "priority": "P1",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "CMP",
+      "name": "Computing and Software Engineering",
+      "problems": [
+        {
+          "id": "CMP-01",
+          "title": "Physical limits of conventional computing",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-02",
+          "title": "Fault-tolerant quantum computing",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-03",
+          "title": "Neuromorphic computing",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-04",
+          "title": "Optical computing",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-05",
+          "title": "Energy-efficient computation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-06",
+          "title": "Distributed computing efficiency",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-07",
+          "title": "Automated software verification",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-08",
+          "title": "Software reliability",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-09",
+          "title": "Automated software development",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-10",
+          "title": "Autonomous software maintenance",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-11",
+          "title": "Large-scale system observability",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-12",
+          "title": "Interoperability between systems",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-13",
+          "title": "Open-source software sustainability",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-14",
+          "title": "Hardware utilization optimization",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "CMP-15",
+          "title": "Long-term digital preservation",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "ROB",
+      "name": "Robotics and Automation",
+      "problems": [
+        {
+          "id": "ROB-01",
+          "title": "General-purpose autonomous robots",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-02",
+          "title": "Dexterous robotic manipulation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-03",
+          "title": "Human-like mobility",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-04",
+          "title": "Autonomous navigation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-05",
+          "title": "Collaborative robotics",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-06",
+          "title": "Self-maintaining robots",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-07",
+          "title": "Safe human-robot interaction",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-08",
+          "title": "Simulation-to-reality transfer",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-09",
+          "title": "Low-cost robotics",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-10",
+          "title": "Swarm robotics",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-11",
+          "title": "Autonomous construction",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-12",
+          "title": "Agricultural robotics",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-13",
+          "title": "Disaster response robotics",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-14",
+          "title": "Space exploration robotics",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-15",
+          "title": "Reliable robotic planning",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ROB-16",
+          "title": "Autonomous industrial inspection",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "IND",
+      "name": "Manufacturing and Industrial Engineering",
+      "problems": [
+        {
+          "id": "IND-01",
+          "title": "Manufacturing defects",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-02",
+          "title": "Industrial energy inefficiency",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-03",
+          "title": "Supply chain disruptions",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-04",
+          "title": "Predictive equipment maintenance",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-05",
+          "title": "Autonomous factories",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-06",
+          "title": "Affordable additive manufacturing",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-07",
+          "title": "Precision manufacturing",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-08",
+          "title": "Semiconductor manufacturing limitations",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-09",
+          "title": "Industrial material waste",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-10",
+          "title": "Closed-loop manufacturing",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-11",
+          "title": "Industrial digital twins",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-12",
+          "title": "Production scheduling optimization",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-13",
+          "title": "Localized manufacturing accessibility",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "IND-14",
+          "title": "Industrial safety",
+          "priority": "P1",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "AGR",
+      "name": "Agriculture and Food",
+      "problems": [
+        {
+          "id": "AGR-01",
+          "title": "Global food insecurity",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-02",
+          "title": "Crop disease detection",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-03",
+          "title": "Climate-resistant crops",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-04",
+          "title": "Agricultural water consumption",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-05",
+          "title": "Food waste",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-06",
+          "title": "Soil degradation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-07",
+          "title": "Fertilizer efficiency",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-08",
+          "title": "Affordable precision agriculture",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-09",
+          "title": "Agricultural yield forecasting",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-10",
+          "title": "Sustainable livestock farming",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-11",
+          "title": "Affordable cultured food",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-12",
+          "title": "Energy-efficient vertical farming",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-13",
+          "title": "Food supply chain optimization",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-14",
+          "title": "Crop genetic diversity preservation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "AGR-15",
+          "title": "Agricultural pest forecasting",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "WAT",
+      "name": "Water and Sanitation",
+      "problems": [
+        {
+          "id": "WAT-01",
+          "title": "Global clean water accessibility",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "WAT-02",
+          "title": "Affordable desalination",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "WAT-03",
+          "title": "Water distribution losses",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "WAT-04",
+          "title": "Groundwater depletion",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "WAT-05",
+          "title": "Water contamination detection",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "WAT-06",
+          "title": "Wastewater treatment",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "WAT-07",
+          "title": "Industrial water recycling",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "WAT-08",
+          "title": "Water demand forecasting",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "WAT-09",
+          "title": "Drought prediction",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "WAT-10",
+          "title": "Flood forecasting",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "WAT-11",
+          "title": "Water resource allocation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "WAT-12",
+          "title": "Affordable sanitation infrastructure",
+          "priority": "P1",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "ENV",
+      "name": "Climate and Environment",
+      "problems": [
+        {
+          "id": "ENV-01",
+          "title": "Greenhouse gas emissions",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-02",
+          "title": "Affordable carbon removal",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-03",
+          "title": "Climate prediction uncertainty",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-04",
+          "title": "Extreme weather forecasting",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-05",
+          "title": "Air pollution",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-06",
+          "title": "Ocean acidification",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-07",
+          "title": "Biodiversity loss",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-08",
+          "title": "Deforestation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-09",
+          "title": "Plastic pollution",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-10",
+          "title": "Electronic waste",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-11",
+          "title": "Ecosystem restoration",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-12",
+          "title": "Environmental monitoring",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-13",
+          "title": "Climate adaptation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-14",
+          "title": "Urban heat islands",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ENV-15",
+          "title": "Ecological tipping-point prediction",
+          "priority": "P1",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "TRN",
+      "name": "Transportation and Infrastructure",
+      "problems": [
+        {
+          "id": "TRN-01",
+          "title": "Traffic congestion",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-02",
+          "title": "Road accidents",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-03",
+          "title": "Reliable autonomous transportation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-04",
+          "title": "Sustainable aviation",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-05",
+          "title": "Efficient public transportation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-06",
+          "title": "Infrastructure deterioration",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-07",
+          "title": "Affordable housing construction",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-08",
+          "title": "Earthquake-resistant infrastructure",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-09",
+          "title": "Urban planning optimization",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-10",
+          "title": "Intelligent logistics",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-11",
+          "title": "Affordable high-speed transportation",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-12",
+          "title": "Maritime transport efficiency",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-13",
+          "title": "Disaster-resilient cities",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "TRN-14",
+          "title": "Infrastructure digital twins",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "SPC",
+      "name": "Space Exploration and Colonization",
+      "problems": [
+        {
+          "id": "SPC-01",
+          "title": "Affordable access to orbit",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-02",
+          "title": "Advanced spacecraft propulsion",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-03",
+          "title": "Long-duration human spaceflight",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-04",
+          "title": "Cosmic radiation protection",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-05",
+          "title": "Microgravity-related health problems",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-06",
+          "title": "Closed-loop life support",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-07",
+          "title": "Lunar settlements",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-08",
+          "title": "Mars settlements",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-09",
+          "title": "Extraterrestrial resource extraction",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-10",
+          "title": "Space debris removal",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-11",
+          "title": "Autonomous spacecraft",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-12",
+          "title": "Space manufacturing",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-13",
+          "title": "Asteroid mining",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-14",
+          "title": "Interplanetary communication",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-15",
+          "title": "Orbital habitat construction",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-16",
+          "title": "Artificial gravity systems",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-17",
+          "title": "Interstellar propulsion",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-18",
+          "title": "Planetary defense against asteroids",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-19",
+          "title": "Extraterrestrial life detection",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-20",
+          "title": "Self-sustaining extraterrestrial settlements",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-21",
+          "title": "Interplanetary resource logistics",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SPC-22",
+          "title": "Autonomous mission planning",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "EDU",
+      "name": "Education and Human Development",
+      "problems": [
+        {
+          "id": "EDU-01",
+          "title": "Global educational inequality",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-02",
+          "title": "Personalized learning",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-03",
+          "title": "Inefficient teaching methods",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-04",
+          "title": "Language barriers",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-05",
+          "title": "Limited scientific literacy",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-06",
+          "title": "Lack of critical thinking skills",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-07",
+          "title": "Poor knowledge retention",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-08",
+          "title": "Reliable skill assessment",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-09",
+          "title": "Outdated educational curricula",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-10",
+          "title": "Teacher shortages",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-11",
+          "title": "Low-resource language education",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-12",
+          "title": "Affordable professional education",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-13",
+          "title": "Measuring educational effectiveness",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-14",
+          "title": "Lifelong learning systems",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "EDU-15",
+          "title": "Identifying individual learning difficulties",
+          "priority": "P1",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "ECO",
+      "name": "Economics and Resource Management",
+      "problems": [
+        {
+          "id": "ECO-01",
+          "title": "Extreme poverty",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-02",
+          "title": "Economic inequality",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-03",
+          "title": "Unemployment caused by automation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-04",
+          "title": "Inefficient resource allocation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-05",
+          "title": "Economic crisis prediction",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-06",
+          "title": "Financial fraud",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-07",
+          "title": "Economic instability",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-08",
+          "title": "Financial accessibility",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-09",
+          "title": "Supply-demand forecasting",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-10",
+          "title": "Sustainable economic growth",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-11",
+          "title": "Circular economy optimization",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-12",
+          "title": "Measuring human well-being beyond GDP",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-13",
+          "title": "Research funding allocation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-14",
+          "title": "Economic transition toward automation",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "ECO-15",
+          "title": "Resource scarcity modeling",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "GOV",
+      "name": "Governance and Civilization Coordination",
+      "problems": [
+        {
+          "id": "GOV-01",
+          "title": "Corruption",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-02",
+          "title": "Government inefficiency",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-03",
+          "title": "Lack of institutional transparency",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-04",
+          "title": "Political misinformation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-05",
+          "title": "International conflict",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-06",
+          "title": "Global coordination failures",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-07",
+          "title": "Ineffective public policies",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-08",
+          "title": "Poor long-term planning",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-09",
+          "title": "Access to justice",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-10",
+          "title": "Human rights protection",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-11",
+          "title": "Public resource mismanagement",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-12",
+          "title": "Scientific policy evaluation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-13",
+          "title": "Institutional resilience",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "GOV-14",
+          "title": "Intergenerational decision-making",
+          "priority": "P1",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "SEC",
+      "name": "Cybersecurity and Digital Trust",
+      "problems": [
+        {
+          "id": "SEC-01",
+          "title": "Software vulnerabilities",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-02",
+          "title": "Zero-day vulnerability detection",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-03",
+          "title": "Automated defensive security",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-04",
+          "title": "Digital identity fraud",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-05",
+          "title": "Data privacy",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-06",
+          "title": "Critical infrastructure protection",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-07",
+          "title": "AI system security",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-08",
+          "title": "Deepfake detection",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-09",
+          "title": "Post-quantum cryptography adoption",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-10",
+          "title": "Secure software supply chains",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-11",
+          "title": "Reliable digital information provenance",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-12",
+          "title": "Privacy-preserving machine learning",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-13",
+          "title": "Distributed system security",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-14",
+          "title": "Automated vulnerability remediation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SEC-15",
+          "title": "Secure autonomous agents",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "RSK",
+      "name": "Civilization and Existential Risk",
+      "problems": [
+        {
+          "id": "RSK-01",
+          "title": "Catastrophic climate change",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-02",
+          "title": "Global pandemics",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-03",
+          "title": "Nuclear conflict prevention",
+          "priority": "P2",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-04",
+          "title": "Dangerous AI failures",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-05",
+          "title": "Asteroid impacts",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-06",
+          "title": "Extreme solar storms",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-07",
+          "title": "Global food system collapse",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-08",
+          "title": "Critical infrastructure collapse",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-09",
+          "title": "Global supply chain collapse",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-10",
+          "title": "Biodiversity collapse",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-11",
+          "title": "Permanent loss of human knowledge",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-12",
+          "title": "Emerging technology misuse",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-13",
+          "title": "Civilization recovery planning",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-14",
+          "title": "Cascading disaster modeling",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "RSK-15",
+          "title": "Global early warning systems",
+          "priority": "P1",
+          "status": "unvalidated"
+        }
+      ]
+    },
+    {
+      "code": "SIM",
+      "name": "Human Civilization Simulation",
+      "problems": [
+        {
+          "id": "SIM-01",
+          "title": "Population dynamics simulation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-02",
+          "title": "Economic system simulation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-03",
+          "title": "Technological progress modeling",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-04",
+          "title": "Energy transition simulation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-05",
+          "title": "Resource depletion simulation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-06",
+          "title": "Civilization growth modeling",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-07",
+          "title": "Civilization collapse modeling",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-08",
+          "title": "Biological evolution simulation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-09",
+          "title": "Scientific discovery modeling",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-10",
+          "title": "Cross-domain dependency modeling",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-11",
+          "title": "Policy outcome simulation",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-12",
+          "title": "Planetary resource management",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-13",
+          "title": "Kardashev-scale transition scenarios",
+          "priority": "P1",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-14",
+          "title": "Simulation validation against real-world data",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-15",
+          "title": "Uncertainty propagation across simulations",
+          "priority": "P0",
+          "status": "unvalidated"
+        },
+        {
+          "id": "SIM-16",
+          "title": "Large-scale agent-based modeling",
+          "priority": "P0",
+          "status": "unvalidated"
+        }
+      ]
+    }
+  ]
+}
