@@ -538,6 +538,10 @@ All entries are unvalidated. Before active research, define a bounded question, 
 | SIM-15 | Uncertainty propagation across simulations | P0 |
 | SIM-16 | Large-scale agent-based modeling | P0 |
 
+## Detailed problem records
+
+Browse the [field index](fields/README.md). `data/problems.json` is authoritative for IDs, titles and priorities.
+
 ## Research workflow
 
 Select a bounded problem → review existing evidence → identify a gap → establish baseline and evaluation protocol → run reproducible experiments → adversarial review → publish results and update registry.
