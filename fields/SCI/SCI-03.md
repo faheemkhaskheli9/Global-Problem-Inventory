@@ -27,3 +27,7 @@ Audit 10 public small-ML repositories against the published reproducibility chec
 Compare original instructions with a standardized environment manifest on clean containers; record execution success, time, metric deviation and failure category. Repeat three runs. Do not equate rerunning code with independent replication.
 
 Acceptance: publish executable configuration, raw results, failure cases and limitations; no improvement claimed without evidence.
+
+## Pilot implementation
+
+Run `python experiments/sci03.py` from the repository root. The pilot reruns only trusted SIM-14 code, records source and output hashes, environment, execution failure categories, analytical acceptance and agreement with previously published rounded means (absolute tolerance 5e-6). It is a same-environment repeatability audit, not independent replication or a clean-container comparison. Historical disagreement must be investigated, not overwritten. The external ten-repository study remains pending; select repositories using a preregistered protocol and execute untrusted code only in isolated, network-restricted environments with resource limits and no secrets.
