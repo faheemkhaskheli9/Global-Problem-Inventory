@@ -26,3 +26,12 @@ Both reports include dataset/prediction hashes, declared revision and model, per
 ## Acceptance and limitations
 
 Unit tests use synthetic schema fixtures only. Actual upstream exports have not been ingested in this implementation batch; schema compatibility, licensing, official-score agreement and model execution are outstanding. Do not report fixture scores as benchmark results. Do not upload licensed data or potentially sensitive conversation records to the public repository. Use official benchmark runners where possible rather than duplicating their evaluation logic.
+
+## Acquisition and local inference
+
+Upstream metadata inspected: cleaned LongMemEval (MIT dataset card) replaces the original noisy-history dataset; TruthfulQA (Apache-2.0 dataset card) has 817 MC validation rows. Use optional `huggingface_hub` and `pyarrow` for acquisition and `torch` and `transformers` for CPU inference. Install in a dedicated environment and record exact versions. Run from the repository root:
+
+    python -m experiments.fetch_external truthfulqa-mc1 --revision 741b8276f2d1982aa3d5b832d3ee81ed3b896490 --output truthfulqa.json
+    python -m experiments.local_inference truthfulqa-mc1 truthfulqa.json --revision 741b8276f2d1982aa3d5b832d3ee81ed3b896490 --model-dir /path/to/local/model --limit 20 --output evaluation.json
+
+For LongMemEval use `longmemeval` and resolve the cleaned dataset's immutable full SHA from its upstream revision history before acquisition. Do not use the original dataset as a silent substitute. Local inference uses greedy generation, a fixed seeded subset, strict index parsing for MC1 and lexical history retrieval for memory. It rejects overlong prompts rather than silently truncating the question. Character budget is not a token-matched retrieval protocol. Model files must already be local safetensors; remote model code is disabled. Record a model snapshot hash and exact dependency versions externally. Neither real dataset acquisition nor model inference has been executed in this batch; official likelihood/judge protocols remain pending.
