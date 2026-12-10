@@ -27,3 +27,7 @@ Select one simple queue simulation; compare numerical results with the analytic 
 Test conservation and limiting cases, multiple seeds and confidence intervals; predeclare tolerance and separate calibration from validation. Without observed data, claim verification only.
 
 Acceptance: publish executable configuration, raw results, failure cases and limitations; no improvement claimed without evidence.
+
+## Experiment progress
+
+Analytical verification pilot executed: all six tolerance checks passed across 30 runs. See [results and reproducibility instructions](../../experiments/SIM-14-results.md). Empirical validation remains open; registry status unchanged.
