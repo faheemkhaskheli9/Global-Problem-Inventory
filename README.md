@@ -559,6 +559,10 @@ Run `python scripts/research.py validate`, `python scripts/research.py rank`, or
 
 Run `python experiments/run_all.py --output results/new-run` from the repository root. The directory must not exist. Use `--only AI-03 AI-04` for selected pilots. The runner saves raw JSON, stderr, source/output checksums, Git commit, tracked-change status, environment and execution status. CI uploads the same outputs for 30 days. A successful execution is not a scientific validation; only SIM-14 and SCI-03 have explicit analytical/reference acceptance gates. Other pilots are descriptive. The runner executes trusted checked-in code only; it is not a sandbox for external repositories.
 
+## Research reporting
+
+Run `python experiments/report.py results/new-run` to verify artifact checksums and summarize metrics. Add `--baseline results/older-run` to compare historical runs. Metric changes are reported only for matching source, runner, reference-input hashes and recorded Python/platform with clean tracked trees. These checks are conservative but do not establish identical hardware or scientific comparability; timing differences are descriptive. An acceptance gate changing from pass to another state is flagged separately, even if environments differ. Missing pilots are listed. CI creates `summary.json` alongside raw results. Checksums detect accidental corruption, not malicious replacement of both manifest and output. Durable publication of reviewed results is a separate step.
+
 ## Next steps
 
 Start with one narrow P0 contribution. Add evidence references, problem definitions, dependencies, datasets, baselines, measurable outcomes and expert review before expanding. Do not treat simulated or AI-generated results as empirical validation.
