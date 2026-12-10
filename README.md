@@ -555,6 +555,10 @@ Select a bounded problem → review existing evidence → identify a gap → est
 
 Run `python scripts/research.py validate`, `python scripts/research.py rank`, or `python scripts/research.py graph` from the repository root. Empty results mean assessments have not yet been recorded.
 
+## Reproduce experiments
+
+Run `python experiments/run_all.py --output results/new-run` from the repository root. The directory must not exist. Use `--only AI-03 AI-04` for selected pilots. The runner saves raw JSON, stderr, source/output checksums, Git commit, tracked-change status, environment and execution status. CI uploads the same outputs for 30 days. A successful execution is not a scientific validation; only SIM-14 and SCI-03 have explicit analytical/reference acceptance gates. Other pilots are descriptive. The runner executes trusted checked-in code only; it is not a sandbox for external repositories.
+
 ## Next steps
 
 Start with one narrow P0 contribution. Add evidence references, problem definitions, dependencies, datasets, baselines, measurable outcomes and expert review before expanding. Do not treat simulated or AI-generated results as empirical validation.
