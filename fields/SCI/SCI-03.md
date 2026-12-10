@@ -31,3 +31,7 @@ Acceptance: publish executable configuration, raw results, failure cases and lim
 ## Pilot implementation
 
 Run `python experiments/sci03.py` from the repository root. The pilot reruns only trusted SIM-14 code, records source and output hashes, environment, execution failure categories, analytical acceptance and agreement with previously published rounded means (absolute tolerance 5e-6). It is a same-environment repeatability audit, not independent replication or a clean-container comparison. Historical disagreement must be investigated, not overwritten. The external ten-repository study remains pending; select repositories using a preregistered protocol and execute untrusted code only in isolated, network-restricted environments with resource limits and no secrets.
+
+## Follow-up verification
+
+A local reimplementation of the pinned SIM-14 simulation reproduced the six historical rounded mean values within the audit tolerance of 5e-6: population 0.2508102135, 0.9986410093, 4.0242068796; utilization 0.2003178413, 0.4997227435, 0.8019308337. This checks the reference values, not the full three-process audit or independent replication. Previous CI passed the two-run repeatability regression test.
