@@ -10,16 +10,20 @@ Candidate challenge: Simulation validation against real-world data. Scope and bo
 
 ## Evidence and existing approaches
 
-Not yet reviewed.
+Preliminary source: [E-SIM14-001](https://doi.org/10.1057/jos.2012.20). Sargent describes multiple approaches and techniques for simulation verification and validation.
+
+Limitations: General methodology is not validation of any particular model; publisher full text not checked. Independent full-text review pending.
 
 ## Research gap and dependencies
 
-Not yet established.
+Candidate contribution: assess a bounded, reproducible experiment using existing methods. Novelty is not established; search recent work and inspect licenses before implementation. No verified dependencies claimed.
 
 ## Proposed contribution
 
-Identify a bounded computational contribution and compare it with existing tools.
+Select one simple queue simulation; compare numerical results with the analytic M/M/1 baseline, then assess a separately sourced empirical workload if available.
 
 ## Evaluation
 
-Define baseline, datasets, metrics, acceptance criteria, risks, and reproducibility protocol before experimentation.
+Test conservation and limiting cases, multiple seeds and confidence intervals; predeclare tolerance and separate calibration from validation. Without observed data, claim verification only.
+
+Acceptance: publish executable configuration, raw results, failure cases and limitations; no improvement claimed without evidence.
