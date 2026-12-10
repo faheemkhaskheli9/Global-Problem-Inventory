@@ -563,6 +563,10 @@ Run `python experiments/run_all.py --output results/new-run` from the repository
 
 Run `python experiments/report.py results/new-run` to verify artifact checksums and summarize metrics. Add `--baseline results/older-run` to compare historical runs. Metric changes are reported only for matching source, runner, reference-input hashes and recorded Python/platform with clean tracked trees. These checks are conservative but do not establish identical hardware or scientific comparability; timing differences are descriptive. An acceptance gate changing from pass to another state is flagged separately, even if environments differ. Missing pilots are listed. CI creates `summary.json` alongside raw results. Checksums detect accidental corruption, not malicious replacement of both manifest and output. Durable publication of reviewed results is a separate step.
 
+## External benchmarks
+
+See [external benchmark adapters](docs/external-benchmarks.md) for offline LongMemEval and TruthfulQA MC1 scoring, input schemas and provenance. Real dataset/model runs remain pending.
+
 ## Next steps
 
 Start with one narrow P0 contribution. Add evidence references, problem definitions, dependencies, datasets, baselines, measurable outcomes and expert review before expanding. Do not treat simulated or AI-generated results as empirical validation.
