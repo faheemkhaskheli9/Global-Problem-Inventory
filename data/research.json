@@ -11,6 +11,83 @@
       "accessed": "2026-12-10",
       "kind": "peer-reviewed research and review",
       "limitations": "Supervised continual learning experiments; not evidence of general intelligence or current state-of-the-art."
+    },
+    {
+      "id": "E-SCI03-001",
+      "problem_id": "SCI-03",
+      "claim": "Pineau et al. describe the NeurIPS 2019 reproducibility program as an effort to improve how ML research is conducted and evaluated.",
+      "source": "https://www.jmlr.org/papers/v22/20-303.html",
+      "locator": "Abstract or bibliographic title (CMP-05); source metadata",
+      "published": "2021-05-01",
+      "accessed": "2026-12-10",
+      "kind": "Journal article; month precision",
+      "limitations": "Program report, not causal evidence that a checklist improves outcomes. Full-text independent review pending. Dates with month/year precision use first day solely for schema compatibility."
+    },
+    {
+      "id": "E-AI03-001",
+      "problem_id": "AI-03",
+      "claim": "LongMemEval tests information extraction, multi-session and temporal reasoning, updates and abstention in conversational memory.",
+      "source": "https://arxiv.org/abs/2410.10813",
+      "locator": "Abstract or bibliographic title (CMP-05); source metadata",
+      "published": "2024-10-14",
+      "accessed": "2026-12-10",
+      "kind": "Preprint (subsequently ICLR 2025)",
+      "limitations": "Benchmark-specific and potentially contaminated; not a general memory test. Full-text independent review pending. Dates with month/year precision use first day solely for schema compatibility."
+    },
+    {
+      "id": "E-AI04-001",
+      "problem_id": "AI-04",
+      "claim": "TruthfulQA tests answers to questions designed around common misconceptions.",
+      "source": "https://aclanthology.org/2022.acl-long.229/",
+      "locator": "Abstract or bibliographic title (CMP-05); source metadata",
+      "published": "2022-05-01",
+      "accessed": "2026-12-10",
+      "kind": "Conference paper; month precision",
+      "limitations": "Truthfulness on this benchmark is not equivalent to document-grounded factuality; questions may age. Full-text independent review pending. Dates with month/year precision use first day solely for schema compatibility."
+    },
+    {
+      "id": "E-AI05-001",
+      "problem_id": "AI-05",
+      "claim": "AgentBench evaluates agents across eight interactive environments and identifies reasoning, decision and instruction-following failures.",
+      "source": "https://arxiv.org/abs/2308.03688",
+      "locator": "Abstract or bibliographic title (CMP-05); source metadata",
+      "published": "2023-08-07",
+      "accessed": "2026-12-10",
+      "kind": "Preprint (subsequently ICLR 2024)",
+      "limitations": "Historical model results do not establish current performance; benchmark tasks may not reflect deployment. Full-text independent review pending. Dates with month/year precision use first day solely for schema compatibility."
+    },
+    {
+      "id": "E-AI19-001",
+      "problem_id": "AI-19",
+      "claim": "HELM proposes a holistic framework for transparent language model evaluation across scenarios and metrics.",
+      "source": "https://arxiv.org/abs/2211.09110",
+      "locator": "Abstract or bibliographic title (CMP-05); source metadata",
+      "published": "2022-11-16",
+      "accessed": "2026-12-10",
+      "kind": "Preprint",
+      "limitations": "Scenario and metric coverage remain incomplete; old model comparisons are not current rankings. Full-text independent review pending. Dates with month/year precision use first day solely for schema compatibility."
+    },
+    {
+      "id": "E-CMP05-001",
+      "problem_id": "CMP-05",
+      "claim": "MLPerf Power addresses energy efficiency benchmarking across widely different machine-learning system power ranges.",
+      "source": "https://doi.org/10.1109/HPCA61900.2025.00092",
+      "locator": "Abstract or bibliographic title (CMP-05); source metadata",
+      "published": "2025-01-01",
+      "accessed": "2026-12-10",
+      "kind": "Conference paper; year precision",
+      "limitations": "Benchmark methodology does not imply energy savings on local hardware; measurement boundary matters. Full-text independent review pending. Dates with month/year precision use first day solely for schema compatibility."
+    },
+    {
+      "id": "E-SIM14-001",
+      "problem_id": "SIM-14",
+      "claim": "Sargent describes multiple approaches and techniques for simulation verification and validation.",
+      "source": "https://doi.org/10.1057/jos.2012.20",
+      "locator": "Abstract or bibliographic title (CMP-05); source metadata",
+      "published": "2013-01-01",
+      "accessed": "2026-12-10",
+      "kind": "Journal article; issue year precision; abstract indexed",
+      "limitations": "General methodology is not validation of any particular model; publisher full text not checked. Full-text independent review pending. Dates with month/year precision use first day solely for schema compatibility."
     }
   ],
   "scores": [],
