@@ -548,6 +548,7 @@ Select a bounded problem → review existing evidence → identify a gap → est
 
 ## Research standards and tooling
 
+- [Research source discovery directory](docs/research-sources.md)
 - [Evidence standards](docs/evidence-standards.md)
 - [Prioritization rubric](docs/prioritization.md)
 - [Dependency graph semantics](docs/dependencies.md)
