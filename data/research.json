@@ -1,6 +1,18 @@
 {
   "schema_version": "0.1.0",
-  "evidence": [],
+  "evidence": [
+    {
+      "id": "E-AI02-001",
+      "problem_id": "AI-02",
+      "claim": "The authors distinguish task-, domain- and class-incremental learning and empirically compare methods across these settings; performance cannot be assumed to transfer between settings.",
+      "source": "https://doi.org/10.1038/s42256-022-00568-3",
+      "locator": "Abstract and discussion",
+      "published": "2022-12-05",
+      "accessed": "2026-12-10",
+      "kind": "peer-reviewed research and review",
+      "limitations": "Supervised continual learning experiments; not evidence of general intelligence or current state-of-the-art."
+    }
+  ],
   "scores": [],
   "edges": []
 }
