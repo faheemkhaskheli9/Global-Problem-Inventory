@@ -27,3 +27,7 @@ Reuse MLPerf Power principles and compare CPU inference precision and batch sett
 Measure joules per valid prediction using calibrated or documented hardware telemetry, accuracy, latency and throughput. Report idle power and boundary; if no energy instrumentation, label energy unmeasured rather than infer from runtime.
 
 Acceptance: publish executable configuration, raw results, failure cases and limitations; no improvement claimed without evidence.
+
+## Executable pilot
+
+Run `python experiments/cmp05.py`. Compare Python floating-point dot products and fixed-point integer arithmetic (scale 128), across batch chunks 1, 16 and 64, using 512 seeded inputs with 64 features. Report five timing repetitions, median throughput, separately traced Python allocation peak, mean and maximum absolute error, and sign agreement with the floating-point reference. Energy remains explicitly null: no calibrated power instrument is available. Python integers are arbitrary precision, batching is only chunking, tracemalloc excludes native and total process memory, and quantization overhead is included. This is not an optimized inference kernel or MLPerf Power result. Actual model inference, process RSS and calibrated joules per prediction remain pending.
