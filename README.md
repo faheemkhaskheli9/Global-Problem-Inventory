@@ -546,6 +546,14 @@ Browse the [field index](fields/README.md). `data/problems.json` is authoritativ
 
 Select a bounded problem → review existing evidence → identify a gap → establish baseline and evaluation protocol → run reproducible experiments → adversarial review → publish results and update registry.
 
+## Research standards and tooling
+
+- [Evidence standards](docs/evidence-standards.md)
+- [Prioritization rubric](docs/prioritization.md)
+- [Dependency graph semantics](docs/dependencies.md)
+
+Run `python scripts/research.py validate`, `python scripts/research.py rank`, or `python scripts/research.py graph` from the repository root. Empty results mean assessments have not yet been recorded.
+
 ## Next steps
 
 Start with one narrow P0 contribution. Add evidence references, problem definitions, dependencies, datasets, baselines, measurable outcomes and expert review before expanding. Do not treat simulated or AI-generated results as empirical validation.
