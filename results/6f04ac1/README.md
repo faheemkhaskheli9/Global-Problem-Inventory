@@ -34,5 +34,8 @@ The downloaded ZIP hash matched GitHub's digest. All eight output and eight stde
 - AI-19: neutral/biased accuracy 0.878/0.794; kappa 0.756/0.588; swap disagreement 0/0.361.
 - CMP-05: fixed-point MAE 0.011562 at all batch sizes; energy unmeasured.
 
+## Permanent archive
+The [original ZIP](pilot-artifact.zip) is committed byte-for-byte. Its SHA-256 and all 16 manifest output/stderr hashes were rechecked on 2026-12-16. Run `python -m unittest discover -s tests -p test_archived_pilot.py -v` to check archive integrity offline. The original CI artifact expires 2027-01-09; the committed copy is independent of that retention policy.
+
 ## Limitations
-This is a durable summary, not a permanent copy of the raw ZIP. The original CI artifact expires 2027-01-09. Synthetic diagnostics, no independent scientific replication or real-world generalization. No problem status, scores or dependency edges promoted based on these outputs.
+Integrity is not independent replication. Synthetic diagnostics, no independent scientific replication or real-world generalization. No problem status, scores or dependency edges promoted based on these outputs.
